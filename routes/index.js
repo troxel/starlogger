@@ -20,9 +20,10 @@ router.post('/', function(req, res, next) {
     [txt],
     function(err) {
       if (err) {
+        console.error('Failed to insert log row:', err.message);
         return res.status(500).render('index', {
           title: 'StarLogger',
-          error: 'Insert failed: ' + err.message
+          error: 'Insert failed.'
         });
       }
 

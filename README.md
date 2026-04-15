@@ -16,6 +16,7 @@ This app uses the `mysql` driver and expects a MariaDB/MySQL table:
 
 ```sql
 CREATE TABLE log (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
   txt TEXT NOT NULL,
   utc DATETIME NOT NULL,
   local DATETIME NOT NULL
