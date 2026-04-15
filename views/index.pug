@@ -1,0 +1,13 @@
+extends layout
+
+block content
+  h1= title
+  if success
+    p(style='color: green;')= success
+  if error
+    p(style='color: red;')= error
+  form(method='post', action='/')
+    div
+      textarea(name='txt', rows='8', cols='60', required=true)
+    div
+      button(type='submit') Submit
